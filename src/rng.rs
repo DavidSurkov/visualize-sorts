@@ -1,7 +1,5 @@
 use std::time::{SystemTime, UNIX_EPOCH};
 
-// Constants from the famous "Numerical Recipes" textbook.
-// Do not change these! They are finely-tuned mathematical magic numbers.
 // Ensures the numbers scramble drastically and look chaotic on every loop.
 const MULTIPLIER: u64 = 1_664_525;
 
